@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casa Inteligente & Decoração | Seus Achados</title>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --dark: #0f172a;
+            --light: #f8fafc;
+            --accent: #f97316; /* Cor meio Shopee/ML para botões */
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--light);
+            color: var(--dark);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: white;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            padding: 1rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary);
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%);
+            color: white;
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .main-container {
+            max-width: 1200px;
+            margin: 3rem auto;
+            padding: 0 2rem;
+        }
+
+        .section-title {
+            font-size: 1.8rem;
+            margin-bottom: 2rem;
+            text-align: center;
+            position: relative;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+            transition: transform 0.2s;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .product-image {
+            width: 100%;
+            height: 200px;
+            background-color: #e2e8f0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #94a3b8;
+            font-size: 0.9rem;
+        }
+
+        .product-info {
+            padding: 1.5rem;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .product-tag {
+            background-color: #e0f2fe;
+            color: #0369a1;
+            padding: 0.25rem 0.5rem;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            font-weight: bold;
+            align-self: flex-start;
+            margin-bottom: 0.5rem;
+        }
+
+        .product-title {
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+            color: var(--dark);
+        }
+
+        .product-desc {
+            font-size: 0.9rem;
+            color: #64748b;
+            margin-bottom: 1rem;
+        }
+
+        .cta-button {
+            display: block;
+            background-color: var(--accent);
+            color: white;
+            text-align: center;
+            padding: 0.75rem;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.2s;
+        }
+
+        .cta-button:hover {
+            background-color: #ea580c;
+        }
+
+        footer {
+            background-color: var(--dark);
+            color: #94a3b8;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 4rem;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <div class="logo">💡 SmartDecor</div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Transforme sua Casa com Tecnologia e Estilo</h1>
+            <p>Os melhores achados de iluminação, organização e automação do Mercado Livre e Shopee testados por nós.</p>
+        </div>
+    </section>
+
+    <main class="main-container">
+        <h2 class="section-title">🔥 Achados da Semana</h2>
+        
+        <div class="products-grid">
+            
+            <!-- PRODUTO 1 -->
+            <div class="product-card">
+                <!-- Substitua o link da imagem abaixo por uma foto real do produto -->
+                <div class="product-image">📸 Imagem do Produto</div>
+                <div class="product-info">
+                    <span class="product-tag">ILUMINAÇÃO</span>
+                    <h3 class="product-title">Lâmpada Inteligente RGB Wi-Fi</h3>
+                    <p class="product-desc">Controle a iluminação e as cores da sua casa por comando de voz (Alexa/Google) ou pelo celular. Cria cenários incríveis para decoração.</p>
+                    <!-- COLOQUE SEU LINK DE AFILIADO NO HREF ABAIXO -->
+                    <a href="SEU_LINK_DE_AFILIADO_AQUI" target="_blank" class="cta-button">Ver Preço na Shopee</a>
+                </div>
+            </div>
+
+            <!-- PRODUTO 2 -->
+            <div class="product-card">
+                <div class="product-image">📸 Imagem do Produto</div>
+                <div class="product-info">
+                    <span class="product-tag">AUTOMAÇÃO</span>
+                    <h3 class="product-title">Interruptor Touch Wi-Fi Smart</h3>
+                    <p class="product-desc">Substitua seus interruptores antigos e transforme suas lâmpadas normais em inteligentes. Design elegante em vidro temperado.</p>
+                    <a href="SEU_LINK_DE_AFILIADO_AQUI" target="_blank" class="cta-button">Ver no Mercado Livre</a>
+                </div>
+            </div>
+
+            <!-- PRODUTO 3 -->
+            <div class="product-card">
+                <div class="product-image">📸 Imagem do Produto</div>
+                <div class="product-info">
+                    <span class="product-tag">DECORAÇÃO</span>
+                    <h3 class="product-title">Fita LED Neon Flexível 5m</h3>
+                    <p class="product-desc">Perfeita para embutir em painéis de TV, cabeceiras ou gesso. Dá aquele visual futurista e aconchegante ao ambiente.</p>
+                    <a href="SEU_LINK_DE_AFILIADO_AQUI" target="_blank" class="cta-button">Ver Preço Promocional</a>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 SmartDecor - Participamos de programas de afiliados. Ao comprar pelos links, nós recebemos uma pequena comissão sem nenhum custo extra para você.</p>
+    </footer>
+
+</body>
+</html>
